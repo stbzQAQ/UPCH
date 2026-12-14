@@ -1,0 +1,1118 @@
+{
+  "UPCH224_COCO_16B": {
+    "dataset": "coco",
+    "bits": 16,
+    "seconds": 4676.1,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 76.9,
+      "tag": "bal_I0.75_T0.85",
+      "metrics": {
+        "exact_all": {
+          "i2t": 76.52,
+          "t2i": 77.21,
+          "avg": 76.86
+        },
+        "legacy_sort_all": {
+          "i2t": 76.53,
+          "t2i": 77.26,
+          "avg": 76.9
+        },
+        "at5k": {
+          "i2t": 89.92,
+          "t2i": 89.91,
+          "avg": 89.92
+        },
+        "seen": {
+          "i2t": 77.69,
+          "t2i": 80.43,
+          "avg": 79.06,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 76.41,
+          "t2i": 76.92,
+          "avg": 76.66,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 122218,
+          "unique_codes": 4301,
+          "entropy_bits": 7.6672,
+          "entropy_ratio": 0.4792,
+          "bit_mean_abs": 0.3441,
+          "bit_corr_abs": 0.1926
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 122218,
+          "unique_codes": 3336,
+          "entropy_bits": 7.1693,
+          "entropy_ratio": 0.4481,
+          "bit_mean_abs": 0.343,
+          "bit_corr_abs": 0.1882
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        76.78,
+        76.79
+      ],
+      "tag": "bal_I0.90_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 76.79,
+          "t2i": 76.71,
+          "avg": 76.75
+        },
+        "legacy_sort_all": {
+          "i2t": 76.81,
+          "t2i": 76.78,
+          "avg": 76.79
+        },
+        "at5k": {
+          "i2t": 90.07,
+          "t2i": 89.47,
+          "avg": 89.77
+        },
+        "seen": {
+          "i2t": 77.91,
+          "t2i": 80.24,
+          "avg": 79.07,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 76.69,
+          "t2i": 76.4,
+          "avg": 76.54,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 122218,
+          "unique_codes": 4206,
+          "entropy_bits": 7.6297,
+          "entropy_ratio": 0.4769,
+          "bit_mean_abs": 0.3528,
+          "bit_corr_abs": 0.1945
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 122218,
+          "unique_codes": 3497,
+          "entropy_bits": 7.2676,
+          "entropy_ratio": 0.4542,
+          "bit_mean_abs": 0.3353,
+          "bit_corr_abs": 0.1849
+        }
+      }
+    }
+  },
+  "UPCH224_COCO_32B": {
+    "dataset": "coco",
+    "bits": 32,
+    "seconds": 5014.5,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 80.06,
+      "tag": "bal_I0.75_T0.85",
+      "metrics": {
+        "exact_all": {
+          "i2t": 79.41,
+          "t2i": 80.67,
+          "avg": 80.04
+        },
+        "legacy_sort_all": {
+          "i2t": 79.42,
+          "t2i": 80.7,
+          "avg": 80.06
+        },
+        "at5k": {
+          "i2t": 91.99,
+          "t2i": 91.87,
+          "avg": 91.93
+        },
+        "seen": {
+          "i2t": 80.9,
+          "t2i": 84.72,
+          "avg": 82.81,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 79.27,
+          "t2i": 80.31,
+          "avg": 79.79,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 122218,
+          "unique_codes": 22261,
+          "entropy_bits": 10.9361,
+          "entropy_ratio": 0.3418,
+          "bit_mean_abs": 0.303,
+          "bit_corr_abs": 0.1648
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 122218,
+          "unique_codes": 14488,
+          "entropy_bits": 9.7868,
+          "entropy_ratio": 0.3058,
+          "bit_mean_abs": 0.3112,
+          "bit_corr_abs": 0.1548
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        79.67,
+        79.97
+      ],
+      "tag": "bal_I0.90_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 79.66,
+          "t2i": 80.25,
+          "avg": 79.96
+        },
+        "legacy_sort_all": {
+          "i2t": 79.67,
+          "t2i": 80.28,
+          "avg": 79.97
+        },
+        "at5k": {
+          "i2t": 92.05,
+          "t2i": 91.46,
+          "avg": 91.75
+        },
+        "seen": {
+          "i2t": 81.03,
+          "t2i": 84.61,
+          "avg": 82.82,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 79.53,
+          "t2i": 79.87,
+          "avg": 79.7,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 122218,
+          "unique_codes": 21437,
+          "entropy_bits": 10.8559,
+          "entropy_ratio": 0.3392,
+          "bit_mean_abs": 0.3132,
+          "bit_corr_abs": 0.166
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 122218,
+          "unique_codes": 15541,
+          "entropy_bits": 9.9457,
+          "entropy_ratio": 0.3108,
+          "bit_mean_abs": 0.3053,
+          "bit_corr_abs": 0.1529
+        }
+      }
+    }
+  },
+  "UPCH224_COCO_64B": {
+    "dataset": "coco",
+    "bits": 64,
+    "seconds": 5180.8,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 82.01,
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 81.11,
+          "t2i": 82.89,
+          "avg": 82.0
+        },
+        "legacy_sort_all": {
+          "i2t": 81.12,
+          "t2i": 82.91,
+          "avg": 82.01
+        },
+        "at5k": {
+          "i2t": 92.93,
+          "t2i": 93.04,
+          "avg": 92.99
+        },
+        "seen": {
+          "i2t": 82.59,
+          "t2i": 87.3,
+          "avg": 84.95,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 80.98,
+          "t2i": 82.5,
+          "avg": 81.74,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 122218,
+          "unique_codes": 55151,
+          "entropy_bits": 13.3315,
+          "entropy_ratio": 0.2083,
+          "bit_mean_abs": 0.2993,
+          "bit_corr_abs": 0.167
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 122218,
+          "unique_codes": 37073,
+          "entropy_bits": 12.1217,
+          "entropy_ratio": 0.1894,
+          "bit_mean_abs": 0.3045,
+          "bit_corr_abs": 0.1579
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        81.26,
+        81.79
+      ],
+      "tag": "bal_I1.00_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 81.25,
+          "t2i": 82.31,
+          "avg": 81.78
+        },
+        "legacy_sort_all": {
+          "i2t": 81.26,
+          "t2i": 82.33,
+          "avg": 81.79
+        },
+        "at5k": {
+          "i2t": 92.87,
+          "t2i": 92.51,
+          "avg": 92.69
+        },
+        "seen": {
+          "i2t": 82.72,
+          "t2i": 87.4,
+          "avg": 85.06,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 81.12,
+          "t2i": 81.86,
+          "avg": 81.49,
+          "n_gallery": 107218
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 122218,
+          "unique_codes": 53502,
+          "entropy_bits": 13.2461,
+          "entropy_ratio": 0.207,
+          "bit_mean_abs": 0.3139,
+          "bit_corr_abs": 0.1691
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 122218,
+          "unique_codes": 37073,
+          "entropy_bits": 12.1217,
+          "entropy_ratio": 0.1894,
+          "bit_mean_abs": 0.3045,
+          "bit_corr_abs": 0.1579
+        }
+      }
+    }
+  },
+  "UPCH224_MIR_16B": {
+    "dataset": "mirflickr_24581_53",
+    "bits": 16,
+    "seconds": 4020.3,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 85.6,
+      "tag": "bal_I0.70_T0.92",
+      "metrics": {
+        "exact_all": {
+          "i2t": 85.78,
+          "t2i": 84.75,
+          "avg": 85.26
+        },
+        "legacy_sort_all": {
+          "i2t": 86.29,
+          "t2i": 84.91,
+          "avg": 85.6
+        },
+        "at5k": {
+          "i2t": 94.02,
+          "t2i": 90.61,
+          "avg": 92.31
+        },
+        "seen": {
+          "i2t": 92.61,
+          "t2i": 86.74,
+          "avg": 89.67,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 80.53,
+          "t2i": 83.19,
+          "avg": 81.86,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 24581,
+          "unique_codes": 1346,
+          "entropy_bits": 7.1238,
+          "entropy_ratio": 0.4452,
+          "bit_mean_abs": 0.258,
+          "bit_corr_abs": 0.2428
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 24581,
+          "unique_codes": 1526,
+          "entropy_bits": 7.3828,
+          "entropy_ratio": 0.4614,
+          "bit_mean_abs": 0.2982,
+          "bit_corr_abs": 0.2162
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        84.93,
+        85.56
+      ],
+      "tag": "bal_I0.75_T1.00",
+      "metrics": {
+        "exact_all": {
+          "i2t": 85.69,
+          "t2i": 84.76,
+          "avg": 85.22
+        },
+        "legacy_sort_all": {
+          "i2t": 86.2,
+          "t2i": 84.93,
+          "avg": 85.56
+        },
+        "at5k": {
+          "i2t": 93.85,
+          "t2i": 90.55,
+          "avg": 92.2
+        },
+        "seen": {
+          "i2t": 92.61,
+          "t2i": 86.79,
+          "avg": 89.7,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 80.38,
+          "t2i": 83.17,
+          "avg": 81.77,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 24581,
+          "unique_codes": 1291,
+          "entropy_bits": 7.0691,
+          "entropy_ratio": 0.4418,
+          "bit_mean_abs": 0.2598,
+          "bit_corr_abs": 0.2436
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 24581,
+          "unique_codes": 1475,
+          "entropy_bits": 7.3213,
+          "entropy_ratio": 0.4576,
+          "bit_mean_abs": 0.2962,
+          "bit_corr_abs": 0.2184
+        }
+      }
+    }
+  },
+  "UPCH224_MIR_32B": {
+    "dataset": "mirflickr_24581_53",
+    "bits": 32,
+    "seconds": 2883.7,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 86.67,
+      "tag": "bal_I0.70_T0.92",
+      "metrics": {
+        "exact_all": {
+          "i2t": 87.1,
+          "t2i": 85.81,
+          "avg": 86.45
+        },
+        "legacy_sort_all": {
+          "i2t": 87.42,
+          "t2i": 85.91,
+          "avg": 86.67
+        },
+        "at5k": {
+          "i2t": 94.13,
+          "t2i": 90.96,
+          "avg": 92.54
+        },
+        "seen": {
+          "i2t": 94.46,
+          "t2i": 88.02,
+          "avg": 91.24,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 81.48,
+          "t2i": 84.08,
+          "avg": 82.78,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 24581,
+          "unique_codes": 3942,
+          "entropy_bits": 8.4179,
+          "entropy_ratio": 0.2631,
+          "bit_mean_abs": 0.3002,
+          "bit_corr_abs": 0.2526
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 24581,
+          "unique_codes": 5320,
+          "entropy_bits": 9.0344,
+          "entropy_ratio": 0.2823,
+          "bit_mean_abs": 0.33,
+          "bit_corr_abs": 0.2264
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        85.92,
+        86.64
+      ],
+      "tag": "bal_I0.75_T0.92",
+      "metrics": {
+        "exact_all": {
+          "i2t": 87.05,
+          "t2i": 85.81,
+          "avg": 86.43
+        },
+        "legacy_sort_all": {
+          "i2t": 87.37,
+          "t2i": 85.92,
+          "avg": 86.64
+        },
+        "at5k": {
+          "i2t": 94.05,
+          "t2i": 90.93,
+          "avg": 92.49
+        },
+        "seen": {
+          "i2t": 94.4,
+          "t2i": 88.07,
+          "avg": 91.24,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 81.44,
+          "t2i": 84.05,
+          "avg": 82.74,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 24581,
+          "unique_codes": 3698,
+          "entropy_bits": 8.2953,
+          "entropy_ratio": 0.2592,
+          "bit_mean_abs": 0.302,
+          "bit_corr_abs": 0.2528
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 24581,
+          "unique_codes": 5320,
+          "entropy_bits": 9.0344,
+          "entropy_ratio": 0.2823,
+          "bit_mean_abs": 0.33,
+          "bit_corr_abs": 0.2264
+        }
+      }
+    }
+  },
+  "UPCH224_MIR_64B": {
+    "dataset": "mirflickr_24581_53",
+    "bits": 64,
+    "seconds": 3231.0,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 87.08,
+      "tag": "joint_I0.75_T0.85",
+      "metrics": {
+        "exact_all": {
+          "i2t": 87.62,
+          "t2i": 86.32,
+          "avg": 86.97
+        },
+        "legacy_sort_all": {
+          "i2t": 87.78,
+          "t2i": 86.39,
+          "avg": 87.08
+        },
+        "at5k": {
+          "i2t": 94.17,
+          "t2i": 91.36,
+          "avg": 92.76
+        },
+        "seen": {
+          "i2t": 94.81,
+          "t2i": 88.47,
+          "avg": 91.64,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 81.97,
+          "t2i": 84.63,
+          "avg": 83.3,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 24581,
+          "unique_codes": 9213,
+          "entropy_bits": 10.3773,
+          "entropy_ratio": 0.1621,
+          "bit_mean_abs": 0.3023,
+          "bit_corr_abs": 0.2561
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 24581,
+          "unique_codes": 11887,
+          "entropy_bits": 11.0512,
+          "entropy_ratio": 0.1727,
+          "bit_mean_abs": 0.347,
+          "bit_corr_abs": 0.2331
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        86.39,
+        87.08
+      ],
+      "tag": "joint_I0.75_T0.85",
+      "metrics": {
+        "exact_all": {
+          "i2t": 87.62,
+          "t2i": 86.32,
+          "avg": 86.97
+        },
+        "legacy_sort_all": {
+          "i2t": 87.78,
+          "t2i": 86.39,
+          "avg": 87.08
+        },
+        "at5k": {
+          "i2t": 94.17,
+          "t2i": 91.36,
+          "avg": 92.76
+        },
+        "seen": {
+          "i2t": 94.81,
+          "t2i": 88.47,
+          "avg": 91.64,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 81.97,
+          "t2i": 84.63,
+          "avg": 83.3,
+          "n_gallery": 12581
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 24581,
+          "unique_codes": 9213,
+          "entropy_bits": 10.3773,
+          "entropy_ratio": 0.1621,
+          "bit_mean_abs": 0.3023,
+          "bit_corr_abs": 0.2561
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 24581,
+          "unique_codes": 11887,
+          "entropy_bits": 11.0512,
+          "entropy_ratio": 0.1727,
+          "bit_mean_abs": 0.347,
+          "bit_corr_abs": 0.2331
+        }
+      }
+    }
+  },
+  "UPCH224_NUS_16B": {
+    "dataset": "nuswide_21",
+    "bits": 16,
+    "seconds": 4096.9,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 74.66,
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 73.77,
+          "t2i": 75.17,
+          "avg": 74.47
+        },
+        "legacy_sort_all": {
+          "i2t": 74.02,
+          "t2i": 75.3,
+          "avg": 74.66
+        },
+        "at5k": {
+          "i2t": 85.16,
+          "t2i": 82.89,
+          "avg": 84.03
+        },
+        "seen": {
+          "i2t": 85.03,
+          "t2i": 81.29,
+          "avg": 83.16,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 73.13,
+          "t2i": 74.83,
+          "avg": 73.98,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 192779,
+          "unique_codes": 5110,
+          "entropy_bits": 6.983,
+          "entropy_ratio": 0.4364,
+          "bit_mean_abs": 0.223,
+          "bit_corr_abs": 0.2683
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 192779,
+          "unique_codes": 6160,
+          "entropy_bits": 7.551,
+          "entropy_ratio": 0.4719,
+          "bit_mean_abs": 0.2137,
+          "bit_corr_abs": 0.2533
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        74.02,
+        74.66
+      ],
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 73.77,
+          "t2i": 75.17,
+          "avg": 74.47
+        },
+        "legacy_sort_all": {
+          "i2t": 74.02,
+          "t2i": 75.3,
+          "avg": 74.66
+        },
+        "at5k": {
+          "i2t": 85.16,
+          "t2i": 82.89,
+          "avg": 84.03
+        },
+        "seen": {
+          "i2t": 85.03,
+          "t2i": 81.29,
+          "avg": 83.16,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 73.13,
+          "t2i": 74.83,
+          "avg": 73.98,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 16,
+          "num_samples": 192779,
+          "unique_codes": 5110,
+          "entropy_bits": 6.983,
+          "entropy_ratio": 0.4364,
+          "bit_mean_abs": 0.223,
+          "bit_corr_abs": 0.2683
+        },
+        "text": {
+          "bits": 16,
+          "num_samples": 192779,
+          "unique_codes": 6160,
+          "entropy_bits": 7.551,
+          "entropy_ratio": 0.4719,
+          "bit_mean_abs": 0.2137,
+          "bit_corr_abs": 0.2533
+        }
+      }
+    }
+  },
+  "UPCH224_NUS_32B": {
+    "dataset": "nuswide_21",
+    "bits": 32,
+    "seconds": 3582.4,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 76.18,
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 75.38,
+          "t2i": 76.71,
+          "avg": 76.04
+        },
+        "legacy_sort_all": {
+          "i2t": 75.55,
+          "t2i": 76.8,
+          "avg": 76.18
+        },
+        "at5k": {
+          "i2t": 85.95,
+          "t2i": 83.31,
+          "avg": 84.63
+        },
+        "seen": {
+          "i2t": 87.16,
+          "t2i": 83.07,
+          "avg": 85.11,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 74.69,
+          "t2i": 76.35,
+          "avg": 75.52,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 192779,
+          "unique_codes": 28514,
+          "entropy_bits": 9.1124,
+          "entropy_ratio": 0.2848,
+          "bit_mean_abs": 0.2349,
+          "bit_corr_abs": 0.283
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 192779,
+          "unique_codes": 36058,
+          "entropy_bits": 10.2779,
+          "entropy_ratio": 0.3212,
+          "bit_mean_abs": 0.2277,
+          "bit_corr_abs": 0.2651
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        75.56,
+        76.16
+      ],
+      "tag": "bal_I0.82_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 75.39,
+          "t2i": 76.65,
+          "avg": 76.02
+        },
+        "legacy_sort_all": {
+          "i2t": 75.56,
+          "t2i": 76.76,
+          "avg": 76.16
+        },
+        "at5k": {
+          "i2t": 86.06,
+          "t2i": 83.23,
+          "avg": 84.65
+        },
+        "seen": {
+          "i2t": 87.17,
+          "t2i": 83.18,
+          "avg": 85.18,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 74.7,
+          "t2i": 76.29,
+          "avg": 75.5,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 32,
+          "num_samples": 192779,
+          "unique_codes": 27154,
+          "entropy_bits": 8.9606,
+          "entropy_ratio": 0.28,
+          "bit_mean_abs": 0.2389,
+          "bit_corr_abs": 0.2849
+        },
+        "text": {
+          "bits": 32,
+          "num_samples": 192779,
+          "unique_codes": 36058,
+          "entropy_bits": 10.2779,
+          "entropy_ratio": 0.3212,
+          "bit_mean_abs": 0.2277,
+          "bit_corr_abs": 0.2651
+        }
+      }
+    }
+  },
+  "UPCH224_NUS_64B": {
+    "dataset": "nuswide_21",
+    "bits": 64,
+    "seconds": 3663.3,
+    "cold_reload_bit_exact": true,
+    "aux_zero_bit_exact": true,
+    "probe_post": {
+      "passed": true,
+      "joint_and_separate_exact": true,
+      "image_invariant_to_shuffled_text": true,
+      "text_invariant_to_shuffled_image": true,
+      "aux_zero_exact": true,
+      "rows": 8
+    },
+    "wise_best_avg": {
+      "score": 76.74,
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 76.13,
+          "t2i": 77.19,
+          "avg": 76.66
+        },
+        "legacy_sort_all": {
+          "i2t": 76.24,
+          "t2i": 77.24,
+          "avg": 76.74
+        },
+        "at5k": {
+          "i2t": 86.56,
+          "t2i": 83.62,
+          "avg": 85.09
+        },
+        "seen": {
+          "i2t": 87.96,
+          "t2i": 83.68,
+          "avg": 85.82,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 75.43,
+          "t2i": 76.83,
+          "avg": 76.13,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 192779,
+          "unique_codes": 67861,
+          "entropy_bits": 11.0928,
+          "entropy_ratio": 0.1733,
+          "bit_mean_abs": 0.2562,
+          "bit_corr_abs": 0.2911
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 192779,
+          "unique_codes": 84548,
+          "entropy_bits": 12.7925,
+          "entropy_ratio": 0.1999,
+          "bit_mean_abs": 0.2499,
+          "bit_corr_abs": 0.2659
+        }
+      }
+    },
+    "wise_best_bal": {
+      "bal_key": [
+        76.24,
+        76.74
+      ],
+      "tag": "bal_I0.75_T0.75",
+      "metrics": {
+        "exact_all": {
+          "i2t": 76.13,
+          "t2i": 77.19,
+          "avg": 76.66
+        },
+        "legacy_sort_all": {
+          "i2t": 76.24,
+          "t2i": 77.24,
+          "avg": 76.74
+        },
+        "at5k": {
+          "i2t": 86.56,
+          "t2i": 83.62,
+          "avg": 85.09
+        },
+        "seen": {
+          "i2t": 87.96,
+          "t2i": 83.68,
+          "avg": 85.82,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 75.43,
+          "t2i": 76.83,
+          "avg": 76.13,
+          "n_gallery": 180179
+        }
+      },
+      "health": {
+        "image": {
+          "bits": 64,
+          "num_samples": 192779,
+          "unique_codes": 67861,
+          "entropy_bits": 11.0928,
+          "entropy_ratio": 0.1733,
+          "bit_mean_abs": 0.2562,
+          "bit_corr_abs": 0.2911
+        },
+        "text": {
+          "bits": 64,
+          "num_samples": 192779,
+          "unique_codes": 84548,
+          "entropy_bits": 12.7925,
+          "entropy_ratio": 0.1999,
+          "bit_mean_abs": 0.2499,
+          "bit_corr_abs": 0.2659
+        }
+      }
+    }
+  }
+}
