@@ -1,0 +1,341 @@
+{
+  "description": "Strict end-to-end disjoint-validation epoch and WiSE-FT selection (16-bit, seed=1814, n_val=1000, Server 53)",
+  "runs": {
+    "P01_VAL_UPCH_MIR16": {
+      "setting": "MIR-16b",
+      "method": "UPCH",
+      "dataset": "mirflickr_24581_53",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 35,
+      "wise_tag": "joint_I0.75_T0.92",
+      "val_ema_avg": 85.73,
+      "val_wise_avg": 85.84,
+      "blind_ema": {
+        "exact_all": {
+          "i2t": 85.3,
+          "t2i": 84.52,
+          "avg": 84.91
+        },
+        "legacy_sort_all": {
+          "i2t": 85.84,
+          "t2i": 84.7,
+          "avg": 85.27
+        },
+        "at5k": {
+          "i2t": 93.35,
+          "t2i": 89.98,
+          "avg": 91.66
+        },
+        "seen": {
+          "i2t": 92.31,
+          "t2i": 86.76,
+          "avg": 89.54,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 80.01,
+          "t2i": 82.78,
+          "avg": 81.4,
+          "n_gallery": 12581
+        }
+      },
+      "blind_wise": {
+        "exact_all": {
+          "i2t": 85.69,
+          "t2i": 84.67,
+          "avg": 85.18
+        },
+        "legacy_sort_all": {
+          "i2t": 86.21,
+          "t2i": 84.82,
+          "avg": 85.51
+        },
+        "at5k": {
+          "i2t": 93.85,
+          "t2i": 90.27,
+          "avg": 92.06
+        },
+        "seen": {
+          "i2t": 92.66,
+          "t2i": 86.74,
+          "avg": 89.7,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 80.41,
+          "t2i": 83.07,
+          "avg": 81.74,
+          "n_gallery": 12581
+        }
+      },
+      "wise_delta_avg": 0.24,
+      "wise_delta_exact": 0.27,
+      "wise_delta_unseen": 0.34,
+      "seconds": 3513.6
+    },
+    "P01_VAL_DDSPH_MIR16": {
+      "setting": "MIR-16b",
+      "method": "DDSPH",
+      "dataset": "mirflickr_24581_53",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 40,
+      "val_avg": 83.94,
+      "blind_test": {
+        "exact_all": {
+          "i2t": 83.67,
+          "t2i": 82.75,
+          "avg": 83.21
+        },
+        "legacy_sort_all": {
+          "i2t": 84.18,
+          "t2i": 82.94,
+          "avg": 83.56
+        },
+        "at5k": {
+          "i2t": 91.47,
+          "t2i": 88.08,
+          "avg": 89.77
+        },
+        "seen": {
+          "i2t": 90.51,
+          "t2i": 85.1,
+          "avg": 87.81,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 78.32,
+          "t2i": 80.91,
+          "avg": 79.61,
+          "n_gallery": 12581
+        }
+      },
+      "seconds": 2745.5
+    },
+    "P01_VAL_UPCH_COCO16": {
+      "setting": "COCO-16b",
+      "method": "UPCH",
+      "dataset": "coco",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 15,
+      "wise_tag": "joint_I0.75_T0.85",
+      "val_ema_avg": 75.82,
+      "val_wise_avg": 76.03,
+      "blind_ema": {
+        "exact_all": {
+          "i2t": 76.36,
+          "t2i": 76.86,
+          "avg": 76.61
+        },
+        "legacy_sort_all": {
+          "i2t": 76.38,
+          "t2i": 76.93,
+          "avg": 76.66
+        },
+        "at5k": {
+          "i2t": 89.59,
+          "t2i": 89.47,
+          "avg": 89.53
+        },
+        "seen": {
+          "i2t": 77.63,
+          "t2i": 80.56,
+          "avg": 79.1,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 76.25,
+          "t2i": 76.53,
+          "avg": 76.39,
+          "n_gallery": 107218
+        }
+      },
+      "blind_wise": {
+        "exact_all": {
+          "i2t": 76.52,
+          "t2i": 77.21,
+          "avg": 76.86
+        },
+        "legacy_sort_all": {
+          "i2t": 76.53,
+          "t2i": 77.26,
+          "avg": 76.9
+        },
+        "at5k": {
+          "i2t": 89.92,
+          "t2i": 89.91,
+          "avg": 89.92
+        },
+        "seen": {
+          "i2t": 77.69,
+          "t2i": 80.43,
+          "avg": 79.06,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 76.41,
+          "t2i": 76.92,
+          "avg": 76.66,
+          "n_gallery": 107218
+        }
+      },
+      "wise_delta_avg": 0.24,
+      "wise_delta_exact": 0.25,
+      "wise_delta_unseen": 0.27,
+      "seconds": 4975.8
+    },
+    "P01_VAL_DSPH_COCO16": {
+      "setting": "COCO-16b",
+      "method": "DSPH",
+      "dataset": "coco",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 10,
+      "val_avg": 69.95,
+      "blind_test": {
+        "exact_all": {
+          "i2t": 70.86,
+          "t2i": 70.43,
+          "avg": 70.64
+        },
+        "legacy_sort_all": {
+          "i2t": 70.86,
+          "t2i": 70.51,
+          "avg": 70.69
+        },
+        "at5k": {
+          "i2t": 84.25,
+          "t2i": 83.82,
+          "avg": 84.03
+        },
+        "seen": {
+          "i2t": 71.53,
+          "t2i": 73.37,
+          "avg": 72.45,
+          "n_gallery": 10000
+        },
+        "unseen": {
+          "i2t": 70.8,
+          "t2i": 70.17,
+          "avg": 70.49,
+          "n_gallery": 107218
+        }
+      },
+      "seconds": 3042.2
+    },
+    "P01_VAL_UPCH_NUS16": {
+      "setting": "NUS-16b",
+      "method": "UPCH",
+      "dataset": "nuswide_21",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 15,
+      "wise_tag": "joint_I0.75_T0.75",
+      "val_ema_avg": 74.46,
+      "val_wise_avg": 74.79,
+      "blind_ema": {
+        "exact_all": {
+          "i2t": 73.16,
+          "t2i": 74.83,
+          "avg": 73.99
+        },
+        "legacy_sort_all": {
+          "i2t": 73.46,
+          "t2i": 74.99,
+          "avg": 74.22
+        },
+        "at5k": {
+          "i2t": 84.67,
+          "t2i": 82.69,
+          "avg": 83.68
+        },
+        "seen": {
+          "i2t": 85.11,
+          "t2i": 81.38,
+          "avg": 83.25,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 72.48,
+          "t2i": 74.48,
+          "avg": 73.48,
+          "n_gallery": 180179
+        }
+      },
+      "blind_wise": {
+        "exact_all": {
+          "i2t": 73.77,
+          "t2i": 75.17,
+          "avg": 74.47
+        },
+        "legacy_sort_all": {
+          "i2t": 74.02,
+          "t2i": 75.3,
+          "avg": 74.66
+        },
+        "at5k": {
+          "i2t": 85.16,
+          "t2i": 82.89,
+          "avg": 84.03
+        },
+        "seen": {
+          "i2t": 85.03,
+          "t2i": 81.29,
+          "avg": 83.16,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 73.13,
+          "t2i": 74.83,
+          "avg": 73.98,
+          "n_gallery": 180179
+        }
+      },
+      "wise_delta_avg": 0.44,
+      "wise_delta_exact": 0.48,
+      "wise_delta_unseen": 0.5,
+      "seconds": 4490.3
+    },
+    "P01_VAL_DDSPH_NUS16": {
+      "setting": "NUS-16b",
+      "method": "DDSPH",
+      "dataset": "nuswide_21",
+      "bits": 16,
+      "val_queries": 1000,
+      "best_epoch": 40,
+      "val_avg": 73.06,
+      "blind_test": {
+        "exact_all": {
+          "i2t": 72.29,
+          "t2i": 73.31,
+          "avg": 72.8
+        },
+        "legacy_sort_all": {
+          "i2t": 72.49,
+          "t2i": 73.45,
+          "avg": 72.97
+        },
+        "at5k": {
+          "i2t": 83.06,
+          "t2i": 79.99,
+          "avg": 81.52
+        },
+        "seen": {
+          "i2t": 83.99,
+          "t2i": 79.33,
+          "avg": 81.66,
+          "n_gallery": 10500
+        },
+        "unseen": {
+          "i2t": 71.63,
+          "t2i": 72.97,
+          "avg": 72.3,
+          "n_gallery": 180179
+        }
+      },
+      "seconds": 3894.2
+    }
+  }
+}

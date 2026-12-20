@@ -1,0 +1,291 @@
+{
+  "description": "Controlled 16-bit ranking component ablation (seed=1814, Server 53)",
+  "reference_full_avgopt": {
+    "mirflickr": 85.6,
+    "coco": 76.9,
+    "nuswide_21": 74.66
+  },
+  "reference_wo_lrank_avgopt": {
+    "mirflickr": 82.02,
+    "coco": 69.36,
+    "nuswide_21": 72.4
+  },
+  "runs": {
+    "P02_MIR16_INBATCH_AP": {
+      "dataset": "mirflickr_24581_53",
+      "bits": 16,
+      "seconds": 4428.9,
+      "wise_tag": "bal_I0.70_T1.00",
+      "avg_opt": {
+        "i2t": 86.45,
+        "t2i": 85.1,
+        "avg": 85.78
+      },
+      "exact_all": {
+        "i2t": 85.9,
+        "t2i": 84.94,
+        "avg": 85.42
+      },
+      "at5k": {
+        "i2t": 93.9,
+        "t2i": 90.81,
+        "avg": 92.36
+      },
+      "seen": {
+        "i2t": 93.19,
+        "t2i": 87.02,
+        "avg": 90.1,
+        "n_gallery": 10000
+      },
+      "unseen": {
+        "i2t": 80.43,
+        "t2i": 83.33,
+        "avg": 81.88,
+        "n_gallery": 12581
+      },
+      "bal_opt": 85.77,
+      "bal_tag": "bal_I0.75_T1.00",
+      "delta_vs_full": 0.18,
+      "delta_vs_wo_lrank": 3.76,
+      "config_subset": {
+        "queue_size": 384,
+        "ap_use_queue": 0,
+        "gr_w": 0.0,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    },
+    "P02_MIR16_WO_APQ": {
+      "dataset": "mirflickr_24581_53",
+      "bits": 16,
+      "seconds": 3923.3,
+      "wise_tag": "bal_I0.85_T0.92",
+      "avg_opt": {
+        "i2t": 86.24,
+        "t2i": 85.02,
+        "avg": 85.63
+      },
+      "exact_all": {
+        "i2t": 85.68,
+        "t2i": 84.84,
+        "avg": 85.26
+      },
+      "at5k": {
+        "i2t": 93.75,
+        "t2i": 90.43,
+        "avg": 92.09
+      },
+      "seen": {
+        "i2t": 92.74,
+        "t2i": 87.06,
+        "avg": 89.9,
+        "n_gallery": 10000
+      },
+      "unseen": {
+        "i2t": 80.36,
+        "t2i": 83.13,
+        "avg": 81.74,
+        "n_gallery": 12581
+      },
+      "bal_opt": 85.63,
+      "bal_tag": "bal_I0.85_T0.92",
+      "delta_vs_full": 0.03,
+      "delta_vs_wo_lrank": 3.61,
+      "config_subset": {
+        "queue_size": 384,
+        "ap_use_queue": 0,
+        "gr_w": 0.45,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    },
+    "P02_COCO16_INBATCH_AP": {
+      "dataset": "coco",
+      "bits": 16,
+      "seconds": 5578.5,
+      "wise_tag": "bal_I0.75_T0.85",
+      "avg_opt": {
+        "i2t": 76.52,
+        "t2i": 77.11,
+        "avg": 76.82
+      },
+      "exact_all": {
+        "i2t": 76.51,
+        "t2i": 77.06,
+        "avg": 76.78
+      },
+      "at5k": {
+        "i2t": 89.81,
+        "t2i": 89.58,
+        "avg": 89.69
+      },
+      "seen": {
+        "i2t": 77.65,
+        "t2i": 79.93,
+        "avg": 78.79,
+        "n_gallery": 10000
+      },
+      "unseen": {
+        "i2t": 76.41,
+        "t2i": 76.8,
+        "avg": 76.6,
+        "n_gallery": 107218
+      },
+      "bal_opt": 76.71,
+      "bal_tag": "bal_I0.90_T0.75",
+      "delta_vs_full": -0.08,
+      "delta_vs_wo_lrank": 7.46,
+      "config_subset": {
+        "queue_size": 0,
+        "ap_use_queue": 1,
+        "gr_w": 0.0,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    },
+    "P02_NUS16_INBATCH_AP": {
+      "dataset": "nuswide_21",
+      "bits": 16,
+      "seconds": 9689.7,
+      "wise_tag": "bal_I0.75_T0.85",
+      "avg_opt": {
+        "i2t": 74.15,
+        "t2i": 75.37,
+        "avg": 74.76
+      },
+      "exact_all": {
+        "i2t": 73.89,
+        "t2i": 75.25,
+        "avg": 74.57
+      },
+      "at5k": {
+        "i2t": 85.0,
+        "t2i": 82.73,
+        "avg": 83.86
+      },
+      "seen": {
+        "i2t": 85.47,
+        "t2i": 81.16,
+        "avg": 83.32,
+        "n_gallery": 10500
+      },
+      "unseen": {
+        "i2t": 73.23,
+        "t2i": 74.92,
+        "avg": 74.07,
+        "n_gallery": 180179
+      },
+      "bal_opt": 74.7,
+      "bal_tag": "bal_I0.90_T0.75",
+      "delta_vs_full": 0.1,
+      "delta_vs_wo_lrank": 2.36,
+      "config_subset": {
+        "queue_size": 0,
+        "ap_use_queue": 1,
+        "gr_w": 0.0,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    },
+    "P02_NUS16_WO_QUEUE": {
+      "dataset": "nuswide_21",
+      "bits": 16,
+      "seconds": 8559.3,
+      "wise_tag": "bal_I0.75_T0.75",
+      "avg_opt": {
+        "i2t": 74.0,
+        "t2i": 75.39,
+        "avg": 74.7
+      },
+      "exact_all": {
+        "i2t": 73.77,
+        "t2i": 75.26,
+        "avg": 74.52
+      },
+      "at5k": {
+        "i2t": 84.99,
+        "t2i": 83.0,
+        "avg": 83.99
+      },
+      "seen": {
+        "i2t": 85.05,
+        "t2i": 81.36,
+        "avg": 83.2,
+        "n_gallery": 10500
+      },
+      "unseen": {
+        "i2t": 73.13,
+        "t2i": 74.92,
+        "avg": 74.03,
+        "n_gallery": 180179
+      },
+      "bal_opt": 74.66,
+      "bal_tag": "bal_I0.90_T0.75",
+      "delta_vs_full": 0.04,
+      "delta_vs_wo_lrank": 2.3,
+      "config_subset": {
+        "queue_size": 0,
+        "ap_use_queue": 1,
+        "gr_w": 0.45,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    },
+    "P02_NUS16_WO_GRADED": {
+      "dataset": "nuswide_21",
+      "bits": 16,
+      "seconds": 8982.1,
+      "wise_tag": "bal_I0.75_T0.75",
+      "avg_opt": {
+        "i2t": 74.32,
+        "t2i": 75.34,
+        "avg": 74.83
+      },
+      "exact_all": {
+        "i2t": 74.06,
+        "t2i": 75.22,
+        "avg": 74.64
+      },
+      "at5k": {
+        "i2t": 85.3,
+        "t2i": 82.85,
+        "avg": 84.07
+      },
+      "seen": {
+        "i2t": 85.56,
+        "t2i": 81.28,
+        "avg": 83.42,
+        "n_gallery": 10500
+      },
+      "unseen": {
+        "i2t": 73.41,
+        "t2i": 74.88,
+        "avg": 74.15,
+        "n_gallery": 180179
+      },
+      "bal_opt": 74.83,
+      "bal_tag": "bal_I0.75_T0.75",
+      "delta_vs_full": 0.17,
+      "delta_vs_wo_lrank": 2.43,
+      "config_subset": {
+        "queue_size": 384,
+        "ap_use_queue": 1,
+        "gr_w": 0.0,
+        "split_seed": 1814,
+        "train_seed": 1814,
+        "epochs": 45,
+        "batch_size": 64
+      }
+    }
+  }
+}
