@@ -1,4 +1,4 @@
-# UPCH: CLIP-Based Cross-Modal Hashing with Queue-Augmented Smooth-AP and In-Batch Graded Ranking
+# UPCH: Unified Prior-Preserving Cross-Modal Hashing with Directional Smooth-AP and Offline Weight Fusion
 
 > **Review-Stage Release Notice (Double-Anonymized Submission)**  
 > During peer review, this repository provides the **core model architecture**, **complete training objectives**, **unified GPU retrieval evaluators**, and **raw experimental metric snapshots** for transparent verification of the methodology and reported results.  
@@ -10,9 +10,8 @@
 
 **UPCH** (*Unified Prior-Preserving Cross-Modal Hashing*) strengthens compact CLIP-based $K$-bit binary codes ($K \in \{16, 32, 64\}$) entirely during training and post-training weight merging while keeping test-time visual and textual inference strictly decoupled with zero cross-branch input dependency.
 
-- **Queue-Driven Smooth Ranking ($L_{\text{rank}}$)**: Combines a detached online FIFO hash queue for directionally weighted smooth Hamming Average Precision (*Sym-HBAP*) with an in-batch Jaccard-graded ranking objective ($\mathcal{L}_{\text{grad}}$).
-- **Codebook Geometry & Explicit Empty-Text Bypass ($L_{\text{geo}}, L_{\text{emp}}$)**: Integrates Welch-referenced proxy separation with training-set co-occurrence softening, gradient-compensated queue covariance decorrelation, and a learned prototype bypass for zero-token captions.
-- **Prior-Anchored Optimization & Offline Weight Fusion (*PA-Opt + WiSE-FT*)**: Combines modality-aware LLRD, decoupled L2-SP anchoring, and offline selective backbone interpolation without modifying the inference graph.
+- **Core Engine — Directional Smooth-AP + Offline Weight Fusion (*Sym-HBAP + PA-Opt + WiSE-FT*)**: Combines directionally weighted four-way smooth Hamming Average Precision with modality-aware LLRD, decoupled L2-SP anchoring, and offline selective backbone interpolation without modifying the inference graph.
+- **Adaptive Enhancements — Queue Expansion, Graded Ranking, Geometry & Empty-Text Bypass**: Adds a detached online FIFO hash queue, in-batch Jaccard-graded ranking ($\mathcal{L}_{\text{grad}}$), Welch-referenced proxy separation with queue covariance decorrelation ($\mathcal{L}_{\text{geo}}$), and a learned prototype bypass for zero-token captions ($\mathcal{L}_{\text{emp}}$).
 
 ## Repository Contents & Paper Mapping
 
@@ -25,6 +24,8 @@
 | [`results/abl224_avgopt_unified.json`](results/abl224_avgopt_unified.json) | Unified `AvgOpt` 9-cell controlled ablation and codeword entropy metrics | Tables 5–6, Fig. 3 |
 | [`results/disjoint_wise_val.json`](results/disjoint_wise_val.json) | Disjoint-validation `WiSE-FT` coefficient selection verification across 7 fixed 16-bit EMA checkpoints | Table 9, §4.5 |
 | [`results/fig5_real_data.json`](results/fig5_real_data.json) | Empirical bit-correlation matrices and `mAP@5000` measurements | Fig. 5, §4.4 |
+| [`results/p02_ranking_ablation.json`](results/p02_ranking_ablation.json) | Controlled 16-bit $2\times2$ ranking component ablation (`In-Batch AP`, `w/o Queue`, `w/o GradedRank`) | Table 7, §4.3 |
+| [`results/p01_disjoint_val_selection.json`](results/p01_disjoint_val_selection.json) | End-to-end 16-bit disjoint-validation epoch & WiSE-FT selection results | Table 10, §4.5 |
 
 ## Key Experimental Summary
 
@@ -50,7 +51,30 @@
 | MS-COCO       | 76.49 ± 0.44 | 76.45 ± 0.44 | 76.25 ± 0.44 | +0.24 ± 0.01 |
 | NUS-WIDE-21   | 74.60 ± 0.71 | 74.40 ± 0.70 | 73.91 ± 0.70 | +0.44 ± 0.02 |
 
-### 3. Roadmap for Full Open-Source Release
+### 3. 16-Bit $2\times2$ Ranking Component Ablation (`AvgOpt mAP@ALL`, %, `seed=1814`)
+
+| Variant | MIRFLICKR-25K | MS-COCO | NUS-WIDE-21 |
+|---|:---:|:---:|:---:|
+| `w/o L_rank` (reference) | 82.02 | 69.36 | 72.40 |
+| `In-Batch AP Only` | **85.78** (+3.76) | 76.82 (+7.46) | 74.76 (+2.36) |
+| `w/o Queue` *(+GradedRank)* | 85.76 / 85.63* | 76.60 | 74.70 |
+| `w/o GradedRank` *(+Queue)* | 85.60 | 76.73 | **74.83** |
+| `UPCH (Full)` | 85.60 | **76.90** | 74.66 |
+
+*\*MIR-16b shows both `queue_size=0` (85.76%, also shrinking $\mathcal{L}_{\text{emp}}$ pool) and pure `ap_use_queue=0` (85.63%, keeping $\mathcal{L}_{\text{emp}}$ pool).*
+
+### 4. End-to-End 16-Bit Disjoint-Validation Model Selection (`n_val=1000`, `seed=1814`)
+
+| Dataset | Method | Val-Selected Ep / ($\alpha_I, \alpha_T$) | Val mAP | Test mAP (`AvgOpt`) | `EXACT` | `UNSEEN` | Δ vs. Baseline |
+|---|---|:---:|:---:|:---:|:---:|:---:|:---:|
+| MIRFLICKR-25K | DDSPH | ep40 / — | 83.94 | 83.56 | 83.21 | 79.61 | — |
+| MIRFLICKR-25K | **UPCH (Full)** | ep35 / (0.75, 0.92) | 85.84 | **85.51** *(EMA 85.27)* | **85.18** | **81.74** | **+1.95** |
+| MS-COCO | DSPH | ep10 / — | 69.95 | 70.69 | 70.64 | 70.49 | — |
+| MS-COCO | **UPCH (Full)** | ep15 / (0.75, 0.85) | 76.03 | **76.90** *(EMA 76.66)* | **76.86** | **76.66** | **+6.21** |
+| NUS-WIDE-21 | DDSPH | ep40 / — | 73.06 | 72.97 | 72.80 | 72.30 | — |
+| NUS-WIDE-21 | **UPCH (Full)** | ep15 / (0.75, 0.75) | 74.79 | **74.66** *(EMA 74.22)* | **74.47** | **73.98** | **+1.69** |
+
+### 5. Roadmap for Full Open-Source Release
 - [x] Core model architecture (`models/cmh_net.py`), loss objectives (`losses/objectives.py`), unified GPU evaluator (`eval/evaluator.py`), and JSON result snapshots (`results/`)
 - [ ] Full training entrypoints (`train.py`, `train_baseline.py`), split-index manifests (`seed=1814/2025/2026`), and pretrained checkpoints *(scheduled for public release upon acceptance)*
 
